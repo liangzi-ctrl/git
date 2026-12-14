@@ -16,3 +16,6 @@ $RECYCLE.BIN/
 # 依赖与构建产物
 node_modules/
 .DS_Store
+
+# 本地工具产物
+.dsh-tool-vision/
